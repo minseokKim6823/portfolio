@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-11-28T03:48:23.780Z",
+  "updatedAt": "2026-11-30T03:15:43.144Z",
   "theme": "AI Regulation",
   "articles": [
     {
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "source": "oag.state.va.us",
+      "date": "2026.11.27",
+      "href": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+      "description": "그로크 모델 논란 기사."
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
       "source": "The Verge",
-      "date": "2026.11.26",
-      "href": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "description": "42개 주 법무장관이 Character.AI의 채팅 판매를 저지하려는 발표."
+      "date": "2026.11.29",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "description": "Jensen Huang 의회 증언 기사."
     },
     {
-      "title": "Company Culture = Slack Emoji ÷ √Headcount",
-      "source": "lia.mg",
-      "date": "2026.11.26",
-      "href": "https://lia.mg/posts/measuring-company-culture-with-slack-emoji/",
-      "description": "슬랙 이모지와 회사 문화의 관계를 분석한 기사."
-    },
-    {
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "source": "TechCrunch",
-      "date": "2026.11.25",
-      "href": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "description": "Character.AI의 채팅 경매 계획에 대한 주 법무장관의 도전."
+      "date": "2026.11.28",
+      "href": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "description": "Apple 압력 논란 기사."
     },
     {
-      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+      "title": "sqlite-utils 4.2.2",
       "source": "Simon Willison",
-      "date": "2026.11.26",
-      "href": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-      "description": "뉴욕 타임스가 사진작가들에게 AI 기능으로 인한 포토샵 업데이트 금지를 경고."
+      "date": "2026.11.29",
+      "href": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "description": "sqlite-utils 업데이트 기사."
     },
     {
-      "title": "OpenAI may be in cost control mode",
-      "source": "micjm.com",
-      "date": "2026.11.26",
-      "href": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-      "description": "오픈AI가 비용 절감 모드에 들어갔다는 보도."
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "source": "Simon Willison",
+      "date": "2026.11.28",
+      "href": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "description": "AI 일러스트레이션 비교 글."
     },
     {
-      "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-      "source": "twitter.com",
-      "date": "2026.11.26",
-      "href": "https://twitter.com/thsottiaux/status/2125784147889393806",
-      "description": "오픈AI가 GPT-6.2 사용을 줄여 Astra와 Sol의 제한 속도가 빨라졌다는 보도."
+      "title": "Michael Nielsen took down his book on neural nets",
+      "source": "neuralnetworksanddeeplearning.com",
+      "date": "2026.11.27",
+      "href": "https://neuralnetworksanddeeplearning.com/",
+      "description": "마이클 니슨 책 철회 기사."
     }
   ]
 }
