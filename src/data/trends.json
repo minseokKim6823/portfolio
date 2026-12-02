@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-11-30T03:15:43.144Z",
-  "theme": "AI Regulation",
+  "updatedAt": "2026-12-02T17:20:16.221Z",
+  "theme": "AI 모델 출시, 업계 영향",
   "articles": [
     {
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "source": "oag.state.va.us",
-      "date": "2026.11.27",
-      "href": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-      "description": "그로크 모델 논란 기사."
-    },
-    {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "source": "The Verge",
-      "date": "2026.11.29",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "description": "Jensen Huang 의회 증언 기사."
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
       "source": "TechCrunch",
-      "date": "2026.11.28",
-      "href": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "description": "Apple 압력 논란 기사."
+      "date": "2026.12.02",
+      "href": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "description": "AWS가 Anthropic의 Claude를 온프레미스로 처음 제공하기 시작했다는 기사."
     },
     {
-      "title": "sqlite-utils 4.2.2",
-      "source": "Simon Willison",
-      "date": "2026.11.29",
-      "href": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "description": "sqlite-utils 업데이트 기사."
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "source": "TechCrunch",
+      "date": "2026.12.02",
+      "href": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "description": "OpenAI가 Dots 에이전트를 ChatGPT Plus에 출시했다는 기사."
     },
     {
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "source": "Simon Willison",
-      "date": "2026.11.28",
-      "href": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "description": "AI 일러스트레이션 비교 글."
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "source": "The Verge",
+      "date": "2026.12.02",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "description": "OpenAI가 Dots의 가격을 한 달에 80달러 절감했다는 기사."
     },
     {
-      "title": "Michael Nielsen took down his book on neural nets",
-      "source": "neuralnetworksanddeeplearning.com",
-      "date": "2026.11.27",
-      "href": "https://neuralnetworksanddeeplearning.com/",
-      "description": "마이클 니슨 책 철회 기사."
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "source": "TechCrunch",
+      "date": "2026.12.02",
+      "href": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "description": "Instagram이 비현실적인 AI 생성 콘텐츠를 규제하기 시작했다는 기사."
+    },
+    {
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "source": "TechCrunch",
+      "date": "2026.12.02",
+      "href": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "description": "Ambani의 Jio가 미국 기업 AI 시장을 겨냥한 4억 8천만 달러 규모의 벤처를 시작했다는 기사."
+    },
+    {
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "source": "The Verge",
+      "date": "2026.12.02",
+      "href": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "description": "Instagram이 권장 사항에서 비현실적인 AI 콘텐츠를 금지했다는 기사."
     }
   ]
 }
