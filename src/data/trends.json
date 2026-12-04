@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-02T17:20:16.221Z",
-  "theme": "AI 모델 출시, 업계 영향",
+  "updatedAt": "2026-12-04T10:58:48.420Z",
+  "theme": "AI 모델 출시",
   "articles": [
     {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "title": "Qwen4-35B-A3B",
+      "source": "huggingface.co",
+      "date": "2026.12.04",
+      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "Qwen4-35B-A3B 모델 발표기사."
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "source": "drawsolve.com",
+      "date": "2026.12.04",
+      "href": "https://drawsolve.com/blog/building-with-ai",
+      "description": "I quit big tech to build with AI 글."
+    },
+    {
+      "title": "Prelude 9B open European model",
+      "source": "openeurollm.eu",
+      "date": "2026.12.03",
+      "href": "https://openeurollm.eu/blog/prelude-announcement",
+      "description": "Prelude 9B 오픈 유럽 모델 발표기사."
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "source": "github.com",
+      "date": "2026.12.03",
+      "href": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "description": "MiniMax-M4 모델 발표기사."
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "source": "TechCrunch",
-      "date": "2026.12.02",
-      "href": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "description": "AWS가 Anthropic의 Claude를 온프레미스로 처음 제공하기 시작했다는 기사."
+      "date": "2026.12.04",
+      "href": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "description": "Jensen Huang의 신뢰성 문제 보도기사."
     },
     {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
       "source": "TechCrunch",
-      "date": "2026.12.02",
-      "href": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "description": "OpenAI가 Dots 에이전트를 ChatGPT Plus에 출시했다는 기사."
-    },
-    {
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "source": "The Verge",
-      "date": "2026.12.02",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "description": "OpenAI가 Dots의 가격을 한 달에 80달러 절감했다는 기사."
-    },
-    {
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "source": "TechCrunch",
-      "date": "2026.12.02",
-      "href": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "description": "Instagram이 비현실적인 AI 생성 콘텐츠를 규제하기 시작했다는 기사."
-    },
-    {
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "source": "TechCrunch",
-      "date": "2026.12.02",
-      "href": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "description": "Ambani의 Jio가 미국 기업 AI 시장을 겨냥한 4억 8천만 달러 규모의 벤처를 시작했다는 기사."
-    },
-    {
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "source": "The Verge",
-      "date": "2026.12.02",
-      "href": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "description": "Instagram이 권장 사항에서 비현실적인 AI 콘텐츠를 금지했다는 기사."
+      "date": "2026.12.04",
+      "href": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "description": "Jensen Huang 의회 허위 진술 보도기사."
     }
   ]
 }
