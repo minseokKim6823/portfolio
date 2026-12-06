@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-04T10:58:48.420Z",
-  "theme": "AI 모델 출시",
+  "updatedAt": "2026-12-06T03:07:03.579Z",
+  "theme": "AI 모델 및 암호화 취약점",
   "articles": [
     {
-      "title": "Qwen4-35B-A3B",
-      "source": "huggingface.co",
-      "date": "2026.12.04",
-      "href": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "description": "Qwen4-35B-A3B 모델 발표기사."
-    },
-    {
-      "title": "I quit big tech to build with AI",
-      "source": "drawsolve.com",
-      "date": "2026.12.04",
-      "href": "https://drawsolve.com/blog/building-with-ai",
-      "description": "I quit big tech to build with AI 글."
-    },
-    {
-      "title": "Prelude 9B open European model",
-      "source": "openeurollm.eu",
-      "date": "2026.12.03",
-      "href": "https://openeurollm.eu/blog/prelude-announcement",
-      "description": "Prelude 9B 오픈 유럽 모델 발표기사."
-    },
-    {
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "source": "github.com",
-      "date": "2026.12.03",
-      "href": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "description": "MiniMax-M4 모델 발표기사."
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "source": "TechCrunch",
-      "date": "2026.12.04",
-      "href": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "description": "Jensen Huang의 신뢰성 문제 보도기사."
+      "date": "2026.12.05",
+      "href": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "description": "인터넷 암호화 취약점 발표 기사."
     },
     {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "source": "TechCrunch",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "source": "The Verge",
+      "date": "2026.12.05",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "description": "인터넷 암호화 취약점 발표 기사."
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "source": "anthropic.com",
+      "date": "2026.12.05",
+      "href": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "description": "인터넷 암호화 취약점 발표 기사."
+    },
+    {
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "source": "cleanyour.tv",
       "date": "2026.12.04",
-      "href": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "description": "Jensen Huang 의회 허위 진술 보도기사."
+      "href": "https://cleanyour.tv",
+      "description": "인터넷 암호화 취약점 발표 기사."
+    },
+    {
+      "title": "datasette-llm 0.2a0",
+      "source": "Simon Willison",
+      "date": "2026.12.05",
+      "href": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "description": "데이터베이스 분석 도구 발표 기사."
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "source": "The Verge",
+      "date": "2026.12.05",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "description": "데이터베이스 분석 도구 업데이트 기사."
     }
   ]
 }
