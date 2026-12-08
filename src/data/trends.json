@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-06T03:07:03.579Z",
-  "theme": "AI 모델 및 암호화 취약점",
+  "updatedAt": "2026-12-08T07:30:08.785Z",
+  "theme": "AI 모델 경쟁 및 발전",
   "articles": [
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
       "source": "TechCrunch",
-      "date": "2026.12.05",
-      "href": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "description": "인터넷 암호화 취약점 발표 기사."
+      "date": "2026.12.07",
+      "href": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "description": "LLM CLI 도구의 발전 및 새로운 기능 발표."
     },
     {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "source": "TechCrunch",
+      "date": "2026.12.07",
+      "href": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "description": "실시간 음성 인식 웹 앱 소개."
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
       "source": "The Verge",
-      "date": "2026.12.05",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "description": "인터넷 암호화 취약점 발표 기사."
+      "date": "2026.12.07",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "description": "인공지능 에이전트 연결 협력 발표."
     },
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "source": "anthropic.com",
-      "date": "2026.12.05",
-      "href": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "description": "인터넷 암호화 취약점 발표 기사."
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "source": "TechCrunch",
+      "date": "2026.12.07",
+      "href": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "description": "Cohere 오픈소스 음성 인식 모델 업데이트."
     },
     {
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "source": "cleanyour.tv",
-      "date": "2026.12.04",
-      "href": "https://cleanyour.tv",
-      "description": "인터넷 암호화 취약점 발표 기사."
+      "title": "Welcome to the age of AI paranoia",
+      "source": "The Verge",
+      "date": "2026.12.07",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "description": "AI 시대의 불안 증대 분석."
     },
     {
-      "title": "datasette-llm 0.2a0",
+      "title": "LLM UI Smells & How to Avoid Them",
       "source": "Simon Willison",
-      "date": "2026.12.05",
-      "href": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "description": "데이터베이스 분석 도구 발표 기사."
-    },
-    {
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "source": "The Verge",
-      "date": "2026.12.05",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "description": "데이터베이스 분석 도구 업데이트 기사."
+      "date": "2026.12.07",
+      "href": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "description": "LLM UI 개발 팁 및 주의사항."
     }
   ]
 }
