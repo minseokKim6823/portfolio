@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-08T07:30:08.785Z",
-  "theme": "AI 모델 경쟁 및 발전",
+  "updatedAt": "2026-12-10T10:15:50.409Z",
+  "theme": "AI 모델 경쟁, 규제 논의",
   "articles": [
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "source": "TechCrunch",
-      "date": "2026.12.07",
-      "href": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "description": "LLM CLI 도구의 발전 및 새로운 기능 발표."
-    },
-    {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "source": "TechCrunch",
-      "date": "2026.12.07",
-      "href": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "description": "실시간 음성 인식 웹 앱 소개."
-    },
-    {
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
       "source": "The Verge",
-      "date": "2026.12.07",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "description": "인공지능 에이전트 연결 협력 발표."
+      "date": "2026.12.09",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "description": "챗지피티 안전성 개선 발표."
     },
     {
-      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "source": "theregister.com",
+      "date": "2026.12.09",
+      "href": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "description": "라이브러리 다운로드 증가 보도."
+    },
+    {
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
       "source": "TechCrunch",
-      "date": "2026.12.07",
-      "href": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "description": "Cohere 오픈소스 음성 인식 모델 업데이트."
+      "date": "2026.12.09",
+      "href": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "description": "엔비디아 CEO 급여 삭감 보도."
     },
     {
-      "title": "Welcome to the age of AI paranoia",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "source": "TechCrunch",
+      "date": "2026.12.10",
+      "href": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "description": "넛씽 챌린저 전략 발표."
+    },
+    {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
       "source": "The Verge",
-      "date": "2026.12.07",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "description": "AI 시대의 불안 증대 분석."
+      "date": "2026.12.08",
+      "href": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "description": "엔비디아 칩 밀수 연루 보도."
     },
     {
-      "title": "LLM UI Smells & How to Avoid Them",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
       "source": "Simon Willison",
-      "date": "2026.12.07",
-      "href": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "description": "LLM UI 개발 팁 및 주의사항."
+      "date": "2026.12.09",
+      "href": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "description": "데이터베이스 공개 서비스 소개."
     }
   ]
 }
