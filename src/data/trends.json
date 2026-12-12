@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-10T10:15:50.409Z",
-  "theme": "AI 모델 경쟁, 규제 논의",
+  "updatedAt": "2026-12-12T11:46:34.255Z",
+  "theme": "AI 모델 출시",
   "articles": [
     {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "source": "The Verge",
-      "date": "2026.12.09",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "description": "챗지피티 안전성 개선 발표."
+      "date": "2026.12.11",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "description": "최신 모델 기능 발표기사."
     },
     {
-      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-      "source": "theregister.com",
-      "date": "2026.12.09",
-      "href": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-      "description": "라이브러리 다운로드 증가 보도."
+      "title": "GPT-6.3 Astra",
+      "source": "openai.com",
+      "date": "2026.12.11",
+      "href": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "description": "최신 모델 기능 발표기사."
     },
     {
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
       "source": "TechCrunch",
-      "date": "2026.12.09",
-      "href": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "description": "엔비디아 CEO 급여 삭감 보도."
+      "date": "2026.12.11",
+      "href": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "description": "국가 차원의 AI 정책 논의글."
     },
     {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "source": "TechCrunch",
-      "date": "2026.12.10",
-      "href": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "description": "넛씽 챌린저 전략 발표."
-    },
-    {
-      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-      "source": "The Verge",
-      "date": "2026.12.08",
-      "href": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "description": "엔비디아 칩 밀수 연루 보도."
-    },
-    {
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
       "source": "Simon Willison",
-      "date": "2026.12.09",
-      "href": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "description": "데이터베이스 공개 서비스 소개."
+      "date": "2026.12.11",
+      "href": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "description": "GraphQL 기술 발전 글."
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "source": "The Verge",
+      "date": "2026.12.11",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "description": "새로운 인증 기술 발표기사."
+    },
+    {
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "source": "Simon Willison",
+      "date": "2026.12.11",
+      "href": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "description": "보안 취약점 발표기사."
     }
   ]
 }
