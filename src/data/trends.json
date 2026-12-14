@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-12T11:46:34.255Z",
-  "theme": "AI 모델 출시",
+  "updatedAt": "2026-12-14T09:56:06.672Z",
+  "theme": "AI Regulation",
   "articles": [
     {
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "source": "The Verge",
-      "date": "2026.12.11",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "description": "최신 모델 기능 발표기사."
-    },
-    {
-      "title": "GPT-6.3 Astra",
-      "source": "openai.com",
-      "date": "2026.12.11",
-      "href": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "description": "최신 모델 기능 발표기사."
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
       "source": "TechCrunch",
-      "date": "2026.12.11",
-      "href": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "description": "국가 차원의 AI 정책 논의글."
+      "date": "2026.12.12",
+      "href": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "description": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers 발표."
     },
     {
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "source": "Simon Willison",
-      "date": "2026.12.11",
-      "href": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "description": "GraphQL 기술 발전 글."
+      "title": "Apple Store subscription trial sign-ups",
+      "source": "consumerrights.wiki",
+      "date": "2026.12.12",
+      "href": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "description": "Apple Store subscription trial sign-ups 기사."
     },
     {
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "title": "Claude users’ biggest request is AI safety",
+      "source": "TechCrunch",
+      "date": "2026.12.13",
+      "href": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "description": "Claude users’ biggest request is AI safety 기사."
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
       "source": "The Verge",
-      "date": "2026.12.11",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "description": "새로운 인증 기술 발표기사."
+      "date": "2026.12.12",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "description": "Researchers derailed AI cyberattacks with video games 기사."
     },
     {
-      "title": "Unpatched critical vulnerabilities in orjson",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "source": "TechCrunch",
+      "date": "2026.12.12",
+      "href": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "description": "Zoox co-founder’s newest project is a shape-shifting delivery robot 기사."
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
       "source": "Simon Willison",
-      "date": "2026.12.11",
-      "href": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "description": "보안 취약점 발표기사."
+      "date": "2026.12.13",
+      "href": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "description": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) 발표."
     }
   ]
 }
