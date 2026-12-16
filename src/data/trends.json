@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-14T09:56:06.672Z",
-  "theme": "AI Regulation",
+  "updatedAt": "2026-12-16T09:44:39.986Z",
+  "theme": "AI 모델 출시, 업계 영향",
   "articles": [
     {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "title": "AI agents are running into a busywork problem",
       "source": "TechCrunch",
-      "date": "2026.12.12",
-      "href": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "description": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers 발표."
+      "date": "2026.12.15",
+      "href": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "description": "AI 에이전트의 업계 문제 파악 기사."
     },
     {
-      "title": "Apple Store subscription trial sign-ups",
-      "source": "consumerrights.wiki",
-      "date": "2026.12.12",
-      "href": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "description": "Apple Store subscription trial sign-ups 기사."
-    },
-    {
-      "title": "Claude users’ biggest request is AI safety",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "source": "TechCrunch",
-      "date": "2026.12.13",
-      "href": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "description": "Claude users’ biggest request is AI safety 기사."
+      "date": "2026.12.15",
+      "href": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "description": "대규모 기업의 AI 침해 사고 분석 기사."
     },
     {
-      "title": "Researchers derailed AI cyberattacks with video games",
+      "title": "The New York Times reaches AI licensing deal with Google",
       "source": "The Verge",
-      "date": "2026.12.12",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "description": "Researchers derailed AI cyberattacks with video games 기사."
+      "date": "2026.12.15",
+      "href": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "description": "뉴욕 타임즈와 구글의 AI 라이선스 계약 보도."
     },
     {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "source": "TechCrunch",
-      "date": "2026.12.12",
-      "href": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "description": "Zoox co-founder’s newest project is a shape-shifting delivery robot 기사."
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "source": "The Verge",
+      "date": "2026.12.15",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "description": "마이크로소프트 전 임원의 새 AI 앱 발표 기사."
     },
     {
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "source": "Simon Willison",
-      "date": "2026.12.13",
-      "href": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "description": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) 발표."
+      "title": "Gemini’s computer use is now free on Mac",
+      "source": "The Verge",
+      "date": "2026.12.15",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "description": "지메일의 맥 컴퓨터 무료 사용 보도."
+    },
+    {
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "source": "The Verge",
+      "date": "2026.12.15",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "description": "구글의 음악 구조 분석 기능 소개 기사."
     }
   ]
 }
