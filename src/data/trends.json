@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-16T09:44:39.986Z",
-  "theme": "AI 모델 출시, 업계 영향",
+  "updatedAt": "2026-12-18T01:19:38.467Z",
+  "theme": "AI 모델 출시",
   "articles": [
     {
-      "title": "AI agents are running into a busywork problem",
+      "title": "Mistral 5 Nano and Flash",
+      "source": "mistral.ai",
+      "date": "2026.12.17",
+      "href": "https://mistral.ai/news/mistral-5/",
+      "description": "mistral.ai 새 모델 발표기사."
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
       "source": "TechCrunch",
-      "date": "2026.12.15",
-      "href": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "description": "AI 에이전트의 업계 문제 파악 기사."
+      "date": "2026.12.17",
+      "href": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "description": "Mistral 중국 AI 시장 진출 발표기사."
     },
     {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "source": "The Verge",
+      "date": "2026.12.17",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "description": "GPT-6.3 Astra 악용 유행 보도기사."
+    },
+    {
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
       "source": "TechCrunch",
-      "date": "2026.12.15",
-      "href": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "description": "대규모 기업의 AI 침해 사고 분석 기사."
+      "date": "2026.12.17",
+      "href": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "description": "Pocket 업무 자동화 에이전트 출시 발표기사."
     },
     {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "source": "The Verge",
-      "date": "2026.12.15",
-      "href": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "description": "뉴욕 타임즈와 구글의 AI 라이선스 계약 보도."
+      "title": "Bill C-22's passage is a generational mistake",
+      "source": "openmedia.org",
+      "date": "2026.12.17",
+      "href": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "description": "캐나다 새 미디어 법안 비판기사."
     },
     {
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
       "source": "The Verge",
-      "date": "2026.12.15",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "description": "마이크로소프트 전 임원의 새 AI 앱 발표 기사."
-    },
-    {
-      "title": "Gemini’s computer use is now free on Mac",
-      "source": "The Verge",
-      "date": "2026.12.15",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "description": "지메일의 맥 컴퓨터 무료 사용 보도."
-    },
-    {
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "source": "The Verge",
-      "date": "2026.12.15",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "description": "구글의 음악 구조 분석 기능 소개 기사."
+      "date": "2026.12.17",
+      "href": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "description": "AI 개발자 프라이버시 위협 경고기사."
     }
   ]
 }
