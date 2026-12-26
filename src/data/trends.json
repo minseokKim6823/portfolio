@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-24T02:20:46.548Z",
-  "theme": "AI Regulation",
+  "updatedAt": "2026-12-26T02:09:13.798Z",
+  "theme": "AI 모델 경쟁",
   "articles": [
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "source": "TechCrunch",
-      "date": "2026.12.23",
-      "href": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "description": "Sam Altman 제안의 연방 기관 발족 기사."
-    },
-    {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "source": "TechCrunch",
-      "date": "2026.12.23",
-      "href": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "description": "Anthropic의 AI 에이전트 운영 내부 보도 기사."
-    },
-    {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "source": "TechCrunch",
-      "date": "2026.12.23",
-      "href": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "description": "Cloudflare의 인공지능 해킹 증가 보고 기사."
-    },
-    {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "source": "The Verge",
-      "date": "2026.12.23",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "description": "Anthropic의 AI 모델 안전성 우려 기사."
+      "date": "2026.12.24",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "description": "오픈AI 시험 모델 재개 발표."
     },
     {
-      "title": "No human in the loop",
-      "source": "The Verge",
-      "date": "2026.12.23",
-      "href": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "description": "인공지능의 감독 없는 발전 기사."
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "source": "vectorwire.ai",
+      "date": "2026.12.24",
+      "href": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "description": "제슨 황 언급 엔비디아 최신 발표."
     },
     {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "source": "The Verge",
-      "date": "2026.12.22",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "description": "Grammarly의 AI 전문가 검토 기능 소송 해결 기사."
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "source": "openwall.com",
+      "date": "2026.12.24",
+      "href": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "description": "업스트림 아나크론 백도어 보안 문제."
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "source": "calif.io",
+      "date": "2026.12.24",
+      "href": "https://calif.io/research/airdrop",
+      "description": "에어드롭 연쇄 공격 보안 취약점."
+    },
+    {
+      "title": "A sonnet for another machine",
+      "source": "openai.com",
+      "date": "2026.12.24",
+      "href": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "description": "오픈AI 시험 시 시도 시 손네트 발표."
+    },
+    {
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "source": "fermionresearch.com",
+      "date": "2026.12.24",
+      "href": "https://www.fermionresearch.com/research/neutrino-2/",
+      "description": "뉴트리노 2 모델 출시 발표."
     }
   ]
 }
